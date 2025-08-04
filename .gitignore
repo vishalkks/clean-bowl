@@ -1,0 +1,29 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+export.cfg
+export_presets.cfg
+
+# Godot-specific ignores
+.import/
+*.tmp
+
+# System/tool-specific ignores
+.directory
+.DS_Store
+*~
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+*.iml
+
+# General
+*.log
+
+# Android specific
+android/build/
